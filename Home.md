@@ -91,4 +91,4 @@ Code is released under the GNU General Public License v3.0.
 
 ## 6. Documentation
 
-In order to know more information about what Multi Race Driving can offer to you, please go to the following pages of the wiki.
+In order to know more information about what **Multi Race Driving** can offer to you, please go to the following pages of the wiki.
