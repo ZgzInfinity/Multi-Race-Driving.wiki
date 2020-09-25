@@ -1,6 +1,6 @@
 # World Tour
 
-In this game mode, the player runs in races that take place in various parts of the world. The player has a default initial game time that varies according to the difficulty mode (easy, normal and hard). There are three control points distributed more or less equidistantly along the course. Each time the player passes a checkpoint, the game time increases. If the time expires before reaching the goal, the player is disqualified. This game has been inspired in the _**Sega Megadrive**_ version of _**Super Hang on**_ (1989).
+In this game mode, the player runs in races that take place in various parts of the world. The player has a default initial game time that varies according to the difficulty mode (easy, normal and hard). There are three control points distributed more or less equidistantly along the course. Each time the player passes a checkpoint, the game time increases. If the time expires before reaching the goal, the player is disqualified. This game has been inspired in the _**Sega Megadrive**_ version of _**Super Hang On**_ (1989).
 
 While running, the player must draw lots for traffic vehicles and beat a total of 7 opponents running with him. In order to promote to the next level he must be in first position, otherwise he must repeat the race. This game mode has a total of 4 different looking scenarios representing iconic places in the world. These levels are as follows:
 
