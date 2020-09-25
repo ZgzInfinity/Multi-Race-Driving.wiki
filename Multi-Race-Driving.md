@@ -79,6 +79,8 @@ These are the default controllers of the simulator, but you can change them when
 * Change the soundtrack which is been sounding during the game: Z.
 * Exit the game during the navigation in the interface, pause the game while the player is driving: Esc.
 
+&nbsp;
+
 ## 4. Author
 
 * [ZgzInfinity](https://github.com/ZgzInfinity)
@@ -88,6 +90,8 @@ These are the default controllers of the simulator, but you can change them when
 ## 5. License
 
 Code is released under the GNU General Public License v3.0.
+
+&nbsp;
 
 ## 6. Documentation
 
