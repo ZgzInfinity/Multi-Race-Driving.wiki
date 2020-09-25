@@ -1,6 +1,6 @@
 # Driving Fury
 
-In this game mode, the player must stop an escaped criminal vehicle by colliding with it before the end of the game time. The criminal vehicle departs at a certain distance from the player's vehicle and with the full standard of living. Thus, for each collision, the life of the criminal vehicle decreases. The number of hits to be given depends on the difficulty.
+In this game mode, the player must stop an escaped criminal vehicle by colliding with it before the end of the game time. The criminal vehicle departs at a certain distance from the player's vehicle and with the full standard of living. Thus, for each collision, the life of the criminal vehicle decreases. The number of hits to be given depends on the difficulty. This game has been inspired in the _**Chase HQ**_ game for the arcade machine (1988).
 
 The player must drive and try to reach the checkpoints, crossing the forks and increasing the game time, while trying to stop the criminal.
 
