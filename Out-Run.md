@@ -1,3 +1,5 @@
+# Out Run
+
 This game mode aims to go through five different scenarios, reaching the different control points, to get more seconds of play and reach the goal before time runs out.
 
 Throughout the different scenarios, the player must try both to avoid the traffic vehicles currently on the road and to avoid hitting any obstacles in the scenario. The player reaches the goal when he or she reaches the end of the fifth map. At the end of the four previous scenarios, the player is presented with a fork in the road where he or she can choose to go left or right. Depending on the path they choose, they will go to one scenario or another. The fork is where the checkpoint resides. In this way, when you pass it, the game time increases.
