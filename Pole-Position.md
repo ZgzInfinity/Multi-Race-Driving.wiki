@@ -1,1 +1,23 @@
-Pole Position
+# Pole Position
+
+In this mode, the player must select the circuit where to run, how many laps to run and against how many opponents to run. The objective of the game mode is to go around the chosen circuit by crossing the existing control points before the game time runs out in order to increase it and be in first position by beating the rivals. After the race is over, if the player does not finish first, they are asked if they want to try again.
+
+For this game mode there are a total of 4 different scenarios, in which you can run between 1 and 5 laps, and with a variable number of opponents ranging from 0, useful for reconnaissance laps of the circuit, to a maximum of 7.
+
+These levels are as follows:
+
+* Poland.
+* Fuji.
+* Suzuka.
+* Seaside.
+
+The scoring system follows the same scheme as the _**World Tour**_ mode.
+
+In parallel, the player can compete in this game mode in three possible ways, depending on the type of vehicle driven by the opponents. Based on this criterion, the player can select to play _**Pole Position**_ in the following sub-modalities:
+
+* _**Classic mode**_: in this submodality, the rivals drive the type of vehicle typical of the original video game in which Textit Pole Position is inspired. Since it is based on the game Textit _**Pole Position 2**_, and in this video game the only playable vehicle is the F1 car, all the rivals drive F1 cars.
+
+* _**User mode**_: in this sub-modality the cars driven by the competitors are of the same type as the vehicle chosen by the player.
+* _**Random mode**_: in this mode the type of vehicle driven by the opponents is totally random, so the balls are of different types.
+
+
