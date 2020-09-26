@@ -1,5 +1,4 @@
 # Table of contents
-### [Introduction](Introduction)	 
 ### [World Tour](World-Tour)
 ### [Out Run](Out-Run)	 
 ### [Pole Position](Pole-Position)
