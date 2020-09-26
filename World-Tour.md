@@ -19,5 +19,25 @@ In parallel, the player can compete in this game mode in three possible ways, de
 
 * _**Random mode**_: in this mode the type of vehicle driven by the opponents is totally random, so the balls are of different types.
 
-Here is a comparison between the _**World Tour**_ game mode (first and second images) and the video game that inspired it,  _**Super Hang On**_ (last image).
+Here is a comparison between the _**World Tour**_ game mode and the video game that inspired it,  _**Super Hang On**_.
 
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/59scJgZ/World-Tour.png">
+  <p align="center"> <b>World Tour</b> mode of <b>Multi Race Driving</b> played in <b>Classic Mode</b></p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/M9m5fHm/WTRandom-Mode.png">
+  <p align="center"> <b>World Tour</b> mode of <b>Multi Race Driving</b> played in <b>Random Mode</b></p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/gSVnM5C/Super-Hang-On-Sega.png">
+  <p align="center"> <b>Super Hang On</b> for <b>Sega Mega Drive</b> (1989)</b></p>
+</p>
