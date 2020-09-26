@@ -9,7 +9,7 @@
 
 # Welcome to the Multi Race Driving wiki!
 
-_**Multi Race Driving**_ is a general and customized platform for racing games with 2.5d graphics. This platform has been has been designed using **C++** as a high-level programming language and **SFML**, a simple interface to the various components of your PC, to ease the development of games and multimedia applications. 
+_**Multi Race Driving**_ is a general and customized platform for racing games with 2.5D graphics. This platform has been designed using **C++** as a high-level programming language, and **SFML**, a simple interface for various components of your PC, to ease the development of games and multimedia applications. 
 
 &nbsp;
 
@@ -19,7 +19,7 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Prerequisites
 
-To run successfully _**Multi Race Driving**_, you must comply following requeriments:
+To run successfully _**Multi Race Driving**_, you must comply the following requeriments:
 
 * A version of **Windows** with 64-bit architecture.
 * If you want to run it in **MAC** or **Linux**, currently you have to have installed **WineHq 5**.
@@ -34,7 +34,7 @@ In order to compile the code you have to do the following instructions:
 
 * Clone or download this repository with all its content.
 * Open Codeblocks and create a C++ project in the same folder of the repository. 
-* Add all the all the source (.cc and .cpp) and interface (.h) files provided in the repository.
+* Add all the the source (.cc and .cpp) and interface (.h) files provided in the repository.
 * Configure SFML in Codeblocks like it is indicated in the following [tutorial](https://www.sfml-dev.org/tutorials/2.1/start-cb.php).
 * Add all the _.dll_ files with option _-d_ of SFML in the Debug folder for run the project in Debug mode. If you want to run the code project in Release mode you have to add the _.dll_ files without _-d_ option to the Release folder of the project. This step must be done only if you choose dinamic compilation of the libraries. If you choose static compilation, which is explained in the tutorial too, please omit this step.
 
@@ -54,7 +54,7 @@ In order to execute _**Multi Race Driving**_, you can do any of the following op
 To carry out the development of _**Multi Race Driving**_ the following software has been used:
 
 * The IDE for C++ programming [Codeblocks](http://www.codeblocks.org/), version 17.12.
-* The API of [SFML](https://www.sfml-dev.org/download.php), version 2.5.1, which can be downloaded in the following link
+* The API of [SFML](https://www.sfml-dev.org/download.php), version 2.5.1.
 * The XML parser library [RapidXML](http://rapidxml.sourceforge.net/).
 * [Boreas](https://github.com/aeri/Boreas), a C++ implementation of the Linda framework under **GPL-3.O License**.
 
@@ -72,7 +72,7 @@ To carry out the development of _**Multi Race Driving**_ the following software 
 * Numerous types of artificial intelligence integrated.
 * Configuration of the controllers customizable.
 * Completely new maps available.
-* Fully customisable GUI.
+* Fully customizable GUI.
 
 &nbsp;
 
