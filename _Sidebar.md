@@ -6,5 +6,5 @@
 ### [Driving Fury](Driving-Fury)	 
 ### [Demarrage](Demarrage)
 ### [Multiplayer mode](Multiplayer-mode)
-### [Available vehicles](Vehicles)	 	 
+### [Availablevehicles](Vehicles)	 	 
 
