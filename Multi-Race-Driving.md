@@ -1,6 +1,6 @@
 # Welcome to the Multi Race Driving wiki!
 
-**Multi Race Driving** is a general and customized platform for racing games with 2.5d graphics. This platform has been has been designed using **C++** as a high-level programming language and **SFML**, a simple interface to the various components of your PC, to ease the development of games and multimedia applications. 
+_**Multi Race Driving**_ is a general and customized platform for racing games with 2.5d graphics. This platform has been has been designed using **C++** as a high-level programming language and **SFML**, a simple interface to the various components of your PC, to ease the development of games and multimedia applications. 
 
 &nbsp;
 
@@ -10,7 +10,7 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Prerequisites
 
-To run successfully **Multi Race Driving**, you must comply following requeriments:
+To run successfully _**Multi Race Driving**_, you must comply following requeriments:
 
 * A version of **Windows** with 64-bit architecture.
 * If you want to run it in **MAC** or **Linux**, currently you have to have installed **WineHq 5**.
@@ -33,7 +33,7 @@ In order to compile the code you have to do the following instructions:
 
 ### Execution
 
-In order to execute **Multi Race Driving**, you can do any of the following options:
+In order to execute _**Multi Race Driving**_, you can do any of the following options:
 
 * Execute the .exe file generated when you compile the project in your computer.
 * Download the executable file provided in the Release section of the repository. This executable has been linked statically with both **MinGW** and **SFML** dependencies, so you don´t have to install anything.
@@ -42,7 +42,7 @@ In order to execute **Multi Race Driving**, you can do any of the following opti
 
 ## 2. Software used
 
-To carry out the development of **Multi Race Driving** the following software has been used:
+To carry out the development of _**Multi Race Driving**_ the following software has been used:
 
 * The IDE for C++ programming [Codeblocks](http://www.codeblocks.org/), version 17.12.
 * The API of [SFML](https://www.sfml-dev.org/download.php), version 2.5.1, which can be downloaded in the following link
@@ -95,4 +95,4 @@ Code is released under the GNU General Public License v3.0.
 
 ## 6. Documentation
 
-In order to know more information about what **Multi Race Driving** can offer to you, please go to the following pages of the wiki.
+In order to know more information about what _**Multi Race Driving**_ can offer to you, please go to the following pages of the wiki.
