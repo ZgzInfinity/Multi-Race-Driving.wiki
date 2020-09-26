@@ -2,7 +2,7 @@
 
 In this game mode, the player runs in races that take place in various parts of the world. The player has a default initial game time that varies according to the difficulty mode (easy, normal and hard). There are three control points distributed more or less equidistantly along the course. Each time the player passes a checkpoint, the game time increases. If the time expires before reaching the goal, the player is disqualified. This game has been inspired in the _**Sega Megadrive**_ version of _**Super Hang On**_ (1989).
 
-While running, the player must draw lots for traffic vehicles and beat a total of 7 opponents running with him. In order to promote to the next level he must be in first position, otherwise he must repeat the race. This game mode has a total of 4 different looking scenarios representing iconic places in the world. These levels are as follows:
+While running, the player must avoid lots of traffic vehicles and beat a total of 7 opponents running with him. In order to promote to the next level he must be in first position, otherwise he must repeat the race. This game mode has a total of 4 different looking scenarios representing iconic places in the world. These levels are as follows:
 
 * Sherwood Forest.
 * Egypt.
@@ -13,11 +13,11 @@ The scoring system of this game mode is very simple. For each level and difficul
 
 In parallel, the player can compete in this game mode in three possible ways, depending on the type of vehicle driven by the opponents. Based on this criterion, the player can select to play in the following sub-modalities:
 
-* _**Classic mode**_: in this sub-modality, rivals drive the type of vehicle typical of the original video game in which _**World Tour**_ is inspired. Since it is based on the game Super Hang On, and in that video game the motorbike is the only playable vehicle, all the rivals drive motorbikes.
+* _**Classic mode**_: in this sub-modality, rivals drive the type of vehicle typical of the original video game in which _**World Tour**_ is inspired. Since it is based on the game _**Super Hang On**_, and in that video game the motorbike is the only playable vehicle, all the rivals drive motorbikes.
 
 * _**User mode**_: in this submodality, the cars driven by the competitors are the same type as the vehicle chosen by the player.
 
-* _**Random mode**_: in this mode the type of vehicle driven by the opponents is totally random, so the balls are of different types.
+* _**Random mode**_: in this mode the type of vehicle driven by the opponents is totally random, so the vehicles are of different types.
 
 Here is a comparison between the _**World Tour**_ game mode and the video game that inspired it,  _**Super Hang On**_.
 
