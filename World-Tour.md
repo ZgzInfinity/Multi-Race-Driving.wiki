@@ -19,5 +19,5 @@ In parallel, the player can compete in this game mode in three possible ways, de
 
 * _**Random mode**_: in this mode the type of vehicle driven by the opponents is totally random, so the balls are of different types.
 
-Here is a comparison between the _**World Tour**_ game mode and the video game that inspired it,  _**Super Hang On**_.
+Here is a comparison between the _**World Tour**_ game mode (first and second images) and the video game that inspired it,  _**Super Hang On**_ (last image).
 
