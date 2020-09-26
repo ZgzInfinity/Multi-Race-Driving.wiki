@@ -1,3 +1,12 @@
+&nbsp;
+
+<p align="center">
+    <img src="https://i.ibb.co/bbHSK8h/logo.png" alt="Logo" width=200 height=200>
+  </a>
+</p>
+
+&nbsp;
+
 # Welcome to the Multi Race Driving wiki!
 
 _**Multi Race Driving**_ is a general and customized platform for racing games with 2.5d graphics. This platform has been has been designed using **C++** as a high-level programming language and **SFML**, a simple interface to the various components of your PC, to ease the development of games and multimedia applications. 
