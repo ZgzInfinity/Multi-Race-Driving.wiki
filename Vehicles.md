@@ -6,7 +6,7 @@ The different types of vehicles designed are available to players in all game mo
 
 It should be emphasized that the properties of each vehicle are values set by the developer by default, so that a clear difference can be noticed when driving them. However, these characteristics are totally configurable by the players. In addition, each vehicle, with the exception of the police car, has a palette of up to 8 different colours from which the player can choose.
 
-The playable vehicles have been collected in the _**Devastators**_, _**FormulaOnes**_, _**Minivans**_, _**Motorbikes**_, _**Police**_ and _**Trucks**_ folders, located within the _**Vehicles **_directory, accessible from the main _**Data **_file folder.
+The playable vehicles have been collected in the _**Devastators**_, _**FormulaOnes**_, _**Minivans**_, _**Motorbikes**_, _**Police**_ and _**Trucks**_ folders, located within the _**Vehicles **_directory, accessible from the main _**Data**_ file folder.
 
 In each of the above folders you can find up to a maximum of 8 subfolders representing the different available colours of that type of ball, for example, inside the Devastators folder, you will find the subfolders Devastator1, ...., Devastator8.
 
