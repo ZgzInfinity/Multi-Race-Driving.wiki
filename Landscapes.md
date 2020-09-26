@@ -38,7 +38,7 @@ The layout of the stage is defined in the _**LandScape.xml**_ files and they con
 
 * _**Sprites**_: this node contains a list of all the decorative elements present in the landscape. For each of these elements, the path of the image to be loaded into the simulator file system is indicated in the file.
 
-* _**Terrain**_: this is the most important node in the file as it is where the entire landscape layout appears. The circuit is divided into different parts or fragments represented by the nodes with the identification code PX, where P is an abbreviation of Part and X is the number of the scene fragment.
+* _**Terrain**_: this is the most important node in the file as it is where the entire landscape layout appears. The circuit is divided into different parts or fragments represented by the nodes with the identification code _**PX**_, where _**P**_ is an abbreviation of Part and _**X**_ is the number of the scene fragment.
 
 * _**Color_grass**_: this node represents the colours with which the non-road scenery is painted.
 
