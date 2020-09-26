@@ -5,3 +5,19 @@ It is the only game mode that is inspired by a recent video game. The gameplay i
 In this mode, road traffic and the resistance of the vehicle to be overtaken are the adversities that the player must face. It is the same as the 3 level _**Driving Fury**_ mode in which the vehicle to be driven appears closer and closer to the goal, thus having less space to do so.
 
 The scoring system is identical to _**World Tour**_, _**Pole Position**_ and _**Driving Fury**_.
+
+Here is a comparison between the _**Demarrage**_ mode of _**Multi Race Driving**_ and the _**Demarrage**_ submode of the game _**Need For Speed Undercover**_ for _**PS2**_.
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/fx9CcGd/Demarrage2.png">
+  <p align="center"> <b>Demarrage</b> mode of <b>Multi Race Driving</b></p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/HCmKd14/Demarrage.png">
+  <p align="center"> <b>Demarrage</b> submode of the game <b>Need For Speed Undercover</b> for <b>PS2</b> (2008)</p>
+</p>
