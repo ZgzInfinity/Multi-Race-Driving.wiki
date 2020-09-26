@@ -2,9 +2,9 @@
 
 With the mission of providing players with a greater degree of impressionism, dynamism and originality, _**Multi Race Driving**_ has been designed to support various types of vehicles.
 
-The different types of vehicles designed are available to players in all game modes. However, it should be noted that availability is not synonymous with cost-effectiveness. All bowling alleys have characteristics that make them very different from each other, making some vehicules much more suitable than others, depending on the game mode.
+The different types of vehicles designed are available to players in all game modes. However, it should be noted that availability is not synonymous with cost-effectiveness. All vehicles have characteristics that make them very different from each other, making some vehicles much more suitable than others, depending on the game mode.
 
-It should be emphasized that the properties of each vehicle cited in the table above are values set by the developer by default, so that a clear difference can be noticed when driving them. However, just like the menus of the GUI and the scenarios of the different modes, these characteristics are totally configurable by the players. In addition, each vehicle, with the exception of the police car, has a palette of up to 8 different colours from which the player can choose.
+It should be emphasized that the properties of each vehicle are values set by the developer by default, so that a clear difference can be noticed when driving them. However, these characteristics are totally configurable by the players. In addition, each vehicle, with the exception of the police car, has a palette of up to 8 different colours from which the player can choose.
 
 The playable vehicles have been collected in the _**Devastators**_, _**FormulaOnes**_, _**Minivans**_, _**Motorbikes**_, _**Police**_ and _**Trucks**_ folders, located within the _**Vehicles **_directory, accessible from the main _**Data **_file folder.
 
