@@ -20,4 +20,26 @@ In parallel, the player can compete in this game mode in three possible ways, de
 * _**User mode**_: in this sub-modality the cars driven by the competitors are of the same type as the vehicle chosen by the player.
 * _**Random mode**_: in this mode the type of vehicle driven by the opponents is totally random, so the balls are of different types.
 
+Here is a comparison between the _**Pole Position**_ mode of _**Multi Race Driving**_ and the _**Pole Position 2**_ game of _**Atari**_.
 
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/VgFgqtK/Pole-Position-Mode.png">
+  <p align="center"> <b>Pole Position</b> mode of <b>Multi Race Driving</b> played in <b>Classic mode</b></p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/xzvsk2k/Pole-Position-Random-Mode.png">
+  <p align="center"> <b>Pole Position</b> mode of <b>Multi Race Driving</b> played in <b>Random mode</b></p>
+</p>
+
+&nbsp;
+
+
+<p align="center">
+  <img src="https://i.ibb.co/mB2DCHW/Pole-Position2.jpg">
+  <p align="center"> <b>Pole Position</b> game for <b>Atari</b> (1982)</p>
+</p>
