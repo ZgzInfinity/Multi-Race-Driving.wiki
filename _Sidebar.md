@@ -5,5 +5,6 @@
 ### [Pole Position](Pole-Position)
 ### [Driving Fury](Driving-Fury)	 
 ### [Demarrage](Demarrage)
-### [Multiplayer mode](Multiplayer-mode)	 
+### [Multiplayer mode](Multiplayer-mode)
+### [Available vehicles](Vehicles)	 	 
 
