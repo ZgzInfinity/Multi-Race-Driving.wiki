@@ -203,6 +203,8 @@ At this stage the execution of the race takes place. There are many aspects that
 
 This is the phase after finishing the race. In this phase the player informs the rest of the team members that he has already arrived in a specific position and proceeds to wait for the rest of the participants to arrive. While the players arrive at the goal, the players who have already done so visualize a ranking in which you can see the arrival result, that is the order in which the players have arrived. This ranking determines the starting grid for the successive races. Finally, the circuit selection menu is returned if the owner has marked the Pole Position game mode. If he marked World Tour mode, he moves on to the next level if he has not completed all of them.
 
+&nbsp; 
+
 <p align="center">
   <img src="https://i.ibb.co/56QqwK0/Finish2.png">
   <p align="center">Final classification of a race</p>
