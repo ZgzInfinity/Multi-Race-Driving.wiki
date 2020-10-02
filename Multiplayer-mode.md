@@ -12,6 +12,8 @@ In multiplayer mode players can only play the _**World Tour**_ and _**Pole Posit
 
 ## 2. Phases of the multiplayer mode 
 
+&nbsp; 
+
 The following is a clear and concise explanation of the various parts into which the multiplayer mode is divided. For each of them, we will explain what it consists of and what the player can do in each one of them.
 
 &nbsp;
@@ -153,6 +155,55 @@ At this stage both the owner and the guests select the colour and type of vehicl
 
 At this stage the execution of the race takes place. There are many aspects that are controlled here such as the states of the cars, if they have reached the finish line, the positions, the possible fallen or disconnected players, if the game is cancelled by the owner, even if all the guests players of the group have left it and the owner is alone in the group. In this case the group is canceled too.
 
+&nbsp;
 
+<p align="center">
+  <img src="https://i.ibb.co/L8xxFPM/Jugador1.png">
+  <p align="center">Starting grid as seen from the owner player's perspective</p>
+</p>
 
+&nbsp;
 
+<p align="center">
+  <img src="https://i.ibb.co/zm2jwKH/Jugador2.png">
+  <p align="center">Starting grid as seen from the first guest player's perspective</p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/g3xxcKT/Jugador3.png">
+  <p align="center">Starting grid as seen from the second guest player's perspective</p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/cxGxCgr/Jugador4.png">
+  <p align="center">Starting grid as seen from the third guest player's perspective</p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/NsXv7Yx/Empty-Group.png">
+  <p align="center">Message displayed to the owner when all the guests have left the group</p>
+</p>
+
+&nbsp;
+
+<p align="center">
+  <img src="https://i.ibb.co/TRy2Fsd/Jugador-Out.png">
+  <p align="center">Message displayed to a player when another player, not the owner, has left the group</p>
+</p>
+
+&nbsp;
+
+### 2.5. Classification race
+
+This is the phase after finishing the race. In this phase the player informs the rest of the team members that he has already arrived in a specific position and proceeds to wait for the rest of the participants to arrive. While the players arrive at the goal, the players who have already done so visualize a ranking in which you can see the arrival result, that is the order in which the players have arrived. This ranking determines the starting grid for the successive races. Finally, the circuit selection menu is returned if the owner has marked the Pole Position game mode. If he marked World Tour mode, he moves on to the next level if he has not completed all of them.
+
+<p align="center">
+  <img src="https://i.ibb.co/56QqwK0/Finish2.png">
+  <p align="center">Final classification of a race</p>
+</p>
