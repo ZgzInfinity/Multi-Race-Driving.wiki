@@ -145,7 +145,7 @@ At this stage both the owner and the guests select the colour and type of vehicl
 &nbsp;
 
 <p align="center">
-  <img src="https://i.ibb.co/P5s8fWS/Vehiculo-Select.png">
+  <img src="https://i.ibb.co/4VvX9mt/Vehiculo-Select.png">
   <p align="center">Waiting to the rest of players after selecting the vehicle</p>
 </p>
 
