@@ -21,21 +21,21 @@ The vehicle you want to run with can be selected freely in the vehicle selection
 &nbsp;
 
 <p align="center">
-  <img src="https://i.ibb.co/d6djn8y/Menu-Vehiculos.png">
+  <img src="https://i.ibb.co/6BTyXD7/Menu-Vehiculos.png">
   <p align="center"> Example of one of the available <b>Devastators</b> for the player</p>
 </p>
 
 &nbsp;
 
 <p align="center">
-  <img src="https://i.ibb.co/pPWq7cY/Vehiculo-Moto.png">
+  <img src="https://i.ibb.co/JRYhZdB/Vehiculo-Moto.png">
   <p align="center"> Example of one of the available <b>Motorbikes</b> for the player</p>
 </p>
 
 &nbsp;
 
 <p align="center">
-  <img src="https://i.ibb.co/Lvn3T89/Vehiculo-Camion.png">
+  <img src="https://i.ibb.co/kmFq1vZ/Vehiculo-Camion.png">
   <p align="center"> Example of one of the available <b>Trucks</b> for the player</p>
 </p>
 
