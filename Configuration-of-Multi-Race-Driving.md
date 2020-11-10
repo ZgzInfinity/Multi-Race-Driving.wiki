@@ -1,10 +1,8 @@
-# Configuration of _**Multi Race Driving**_
-
 The following explains in more detail how players can manage both the architecture and the multiplayer mode configuration. This configuration is completely independent from the management of other configurable aspects such as the GUI menus or the scenarios.
 
 &nbsp;
 
-## Architecture configuration
+# Architecture configuration
 
 In the settings, players can make changes related to the SFX and music band volumes, they can adjust the graphics quality and screen resolution, and even modify the controls. The XML configuration file where all this information resides is located, like the previous file, in the Settings directory, present in the main Data file folder. This file, called Configuration.xml, has the structure described below.
 
@@ -25,7 +23,7 @@ First, the version of XML and the character encoding of the file are specified. 
 
 &nbsp;
 
-## Multiplayer mode configuration
+# Multiplayer mode configuration
 
 To configure the multiplayer mode, an XML file has been created where the different players can adjust the server parameters. This file is located in the Settings folder and has the following syntax First, you specify the XML version and character encoding of the file. Then there is the main node of the document, called Settings. The child nodes are those that condition the configuration, and are the following:
 
