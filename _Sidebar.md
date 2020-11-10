@@ -1,4 +1,5 @@
 # Table of contents
+### [Configuration of Multi Race Driving](Configuration-of-Multi-Race-Driving)
 ### [World Tour](World-Tour)
 ### [Out Run](Out-Run)	 
 ### [Pole Position](Pole-Position)
