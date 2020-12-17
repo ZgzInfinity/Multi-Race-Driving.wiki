@@ -25,7 +25,7 @@ First, the version of XML and the character encoding of the file are specified. 
 
 # Multiplayer mode configuration
 
-To configure the multiplayer mode, an XML file has been created where the different players can adjust the server parameters. This file is located in the Settings folder and has the following syntax First, you specify the XML version and character encoding of the file. Then there is the main node of the document, called Settings. The child nodes are those that condition the configuration, and are the following:
+To configure the multiplayer mode, first of all you have download the last release of Boreas, please read the documentation in order to know how it works and how it must be invoked. When you have learned it, there is an XML file has been created where the different players can adjust the server parameters. This file is located in the Settings folder and has the following syntax First, you specify the XML version and character encoding of the file. Then there is the main node of the document, called Settings. The child nodes are those that condition the configuration, and are the following:
 
 * **Domain**: allows you to specify the domain or IP address of the server where the player has Boreas hosted in order to connect from its client.
 * **Port** allows to define the port of the server where the player has hosted Boreas in order to establish communication from its client.
